@@ -1,0 +1,56 @@
+.contacts {
+  background: white;
+  padding: 55px 82px 55px 57px;
+  max-width: 400px;
+  width: 426px;
+height: auto;
+box-sizing: border-box;
+line-height: 44px;
+position: absolute;
+top: 38px;
+left:  360px;
+}
+.sec9{
+  background-image: url(../assets/map.png); 
+  width: 100%;
+background-size: cover;
+background-repeat: no-repeat;
+margin-top: 74px;
+height: 505px;
+box-sizing: border-box;
+position: relative;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1da1f2;
+  font-size: 18px;
+}
+
+.contact-item p {
+  margin: 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.call-btn {
+  margin-top: 20px;
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: none;
+  background: #1da1f2;
+  color: #fff;
+  cursor: pointer;
+}

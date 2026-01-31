@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fb;
+}
+
+.reviews {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.reviews h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.reviews-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.review-card {
+  background: #fff;
+  border: 1px solid #dbe9ff;
+  padding: 30px 20px;
+  width: 280px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.review-card{
+  border: 2px solid #4da3ff;
+}
+
+.review-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.review-card h4 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.review-card p {
+  font-size: 14px;
+  color: #555;
+}
